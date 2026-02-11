@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="nl">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+ </head>
+ <body>
+  <header class="l-header">
+   <nav class="navbar navbar-expand-lg sticky-top bg-white border-bottom" aria-label="Hoofdnavigatie">
+    <div class="container-fluid">
+     <a class="navbar-brand c-logo" href="/"> 
+      <svg class="c-logo__img" width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AutoLux Premium">
+       <rect width="150" height="40" rx="4" fill="#2C2C2C" /> <text x="10" y="26" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B76E79">AutoLux</text> <text x="90" y="26" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#E8E8E8">Premium</text>
+      </svg> 
+     </a>
+     <button class="navbar-toggler c-nav__toggle" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigatie"><span class="navbar-toggler-icon"></span></button>
+     <div class="collapse navbar-collapse c-nav" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 c-nav__list">
+       <li class="nav-item c-nav__item"><a class="nav-link c-nav__link" aria-current="page" href="/">Home</a></li>
+       <li class="nav-item c-nav__item"><a class="nav-link c-nav__link" href="about.html">Over Ons</a></li>
+       <li class="nav-item c-nav__item"><a class="nav-link c-nav__link" href="services.html">Diensten</a></li>
+       <li class="nav-item c-nav__item"><a class="nav-link c-nav__link" href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn c-button c-button--primary ms-lg-3">Vraag Offerte Aan</a>
+     </div>
+    </div>
+   </nav>
+  </header>
+  <main>
+   <section class="hero-section py-5 text-center" data-aos="fade-up">
+    <div class="container py-md-5">
+     <div class="row justify-content-center">
+      <div class="col-12 col-lg-8">
+       <h1 class="display-4 fw-bold mb-3">Bedankt voor uw aanvraag!</h1>
+       <p class="lead mb-4">Uw bericht is succesvol verzonden. Wij nemen binnen 24 uur contact met u op om de details te bespreken.</p>
+       <a href="index.html" class="c-button c-button--primary c-button--large me-sm-3">Terug naar Home</a> <a href="services.html" class="c-button c-button--secondary c-button--large mt-3 mt-sm-0">Bekijk Diensten</a>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="py-4 py-md-5 bg-light" data-aos="fade-up">
+    <div class="container text-center">
+     <div class="ratio ratio-16x9 mb-4" style="max-width:800px;margin:auto;">
+      <img src="https://images.unsplash.com/photo-1597764690523-15bea4c581c9?w=800&amp;h=450&amp;fit=crop" alt="Bedankt voor uw aanvraag bij AutoService Premium" class="img-fluid rounded" loading="lazy" width="800" height="450" style="object-fit:cover">
+     </div>
+     <h2 class="display-6 fw-bold mb-3">We staan klaar om uw auto in topconditie te houden</h2>
+     <p class="lead text-muted mb-4">Onze experts nemen spoedig contact met u op voor de bevestiging van uw afspraak.</p>
+     <a href="about.html" class="c-button c-button--outline">Meer over ons</a>
+    </div>
+   </section>
+  </main>
+  <footer class="l-footer bg-dark text-light py-4 py-md-5">
+   <div class="container">
+    <div class="row g-4">
+     <div class="col-lg-4 mb-4 mb-lg-0">
+      <a class="d-inline-block mb-3 c-logo" href="/"> 
+       <svg class="c-logo__img" width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AutoLux Premium">
+        <rect width="150" height="40" rx="4" fill="#2C2C2C" /> <text x="10" y="26" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B76E79">AutoLux</text> <text x="90" y="26" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#E8E8E8">Premium</text>
+       </svg> 
+      </a>
+      <p class="mb-3">Uw partner voor exclusieve voertuigen en premium automotive service in Nederland.</p>
+      <div class="mb-2">
+       <strong>Adres:</strong>
+       <br>
+       {address}
+      </div>
+      <div class="mb-2">
+       <strong>Telefoon:</strong>
+       <br>
+       <a href="tel:{telephone}" class="text-light text-decoration-none">{telephone}</a>
+      </div>
+      <div>
+       <strong>Email:</strong>
+       <br>
+       <a href="mailto:info@domain.com" class="text-light text-decoration-none">info@domain.com</a>
+      </div>
+     </div>
+     <div class="col-lg-2 col-md-4 col-6">
+      <h3 class="h6 fw-bold mb-3" style="color: #B76E79;">Navigatie</h3>
+      <ul class="list-unstyled c-nav__list">
+       <li class="mb-2"><a href="/" class="text-light text-decoration-none c-nav__link">Home</a></li>
+       <li class="mb-2"><a href="about.html" class="text-light text-decoration-none c-nav__link">Over Ons</a></li>
+       <li class="mb-2"><a href="services.html" class="text-light text-decoration-none c-nav__link">Diensten</a></li>
+       <li class="mb-2"><a href="contact.html" class="text-light text-decoration-none c-nav__link">Contact</a></li>
+      </ul>
+     </div>
+     <div class="col-lg-3 col-md-4 col-6">
+      <h3 class="h6 fw-bold mb-3" style="color: #B76E79;">Legal</h3>
+      <ul class="list-unstyled">
+       <li class="mb-2"><a href="privacy.html" class="text-light text-decoration-none">Privacy Beleid</a></li>
+       <li class="mb-2"><a href="terms_and_conditions.html" class="text-light text-decoration-none">Algemene Voorwaarden</a></li>
+       <li class="mb-2"><a href="terms_of_services.html" class="text-light text-decoration-none">Servicevoorwaarden</a></li>
+       <li class="mb-2"><a href="cookie_policy.html" class="text-light text-decoration-none">Cookie Beleid</a></li>
+       <li class="mb-2"><a href="gdpr-rights.html" class="text-light text-decoration-none">AVG Rechten</a></li>
+       <li class="mb-2"><a href="impressum.html" class="text-light text-decoration-none">Impressum</a></li>
+      </ul>
+     </div>
+     <div class="col-lg-3 col-md-4">
+      <h3 class="h6 fw-bold mb-3" style="color: #B76E79;">Openingstijden</h3>
+      <ul class="list-unstyled small">
+       <li class="mb-1">Maandag - Vrijdag: 09:00 - 18:00</li>
+       <li class="mb-1">Zaterdag: 10:00 - 16:00</li>
+       <li class="mb-1">Zondag: Gesloten</li>
+      </ul>
+     </div>
+    </div>
+    <hr class="my-4" style="border-color: rgba(255,255,255,0.1);">
+    <div class="row">
+     <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+      <p class="mb-0 small">© 2025 AutoLux Premium. Alle rechten voorbehouden.</p>
+     </div>
+     <div class="col-md-6 text-center text-md-end">
+      <p class="mb-0 small">Ontworpen met passie voor automotive uitmuntendheid</p>
+     </div>
+    </div>
+   </div>
+  </footer>
+  <script src="script.js" defer></script>
+ </body>
+</html>
