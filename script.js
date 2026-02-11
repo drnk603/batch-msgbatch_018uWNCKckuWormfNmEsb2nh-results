@@ -152,8 +152,8 @@
 
       if (!linkPath || linkPath.startsWith('#')) continue;
 
-      var normalizedLinkPath = linkPath.replace(/^//, '').replace(//$/, '');
-      var normalizedCurrentPath = currentPath.replace(/^//, '').replace(//$/, '');
+      var normalizedLinkPath = linkPath.replace(/^\/\//, '').replace(/\/\/$/, '');
+      var normalizedCurrentPath = currentPath.replace(/^\/\//, '').replace(/\/\/$/, '');
 
       if (normalizedLinkPath === normalizedCurrentPath || 
           (normalizedCurrentPath === '' && (normalizedLinkPath === 'index.html' || normalizedLinkPath === '')) ||
@@ -177,8 +177,8 @@
     var patterns = {
       firstName: /^[a-zA-ZÀ-ÿs-']{2,50}$/,
       lastName: /^[a-zA-ZÀ-ÿs-']{2,50}$/,
-      email: /^[^s@]+@[^s@]+.[^s@]+$/,
-      phone: /^[+-ds()]{10,20}$/,
+      email: /^[^s@]+@[^s@]+\.[^s@]+$/,
+      phone: /^[+\-ds()]{10,20}$/,
       subject: /^.{2,100}$/,
       message: /^.{10,1000}$/
     };

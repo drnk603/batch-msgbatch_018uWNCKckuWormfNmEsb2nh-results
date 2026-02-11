@@ -920,7 +920,6 @@ table {
   padding: var(--space-lg);
   box-shadow: var(--shadow-sm);
   transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
-  height: 100%;
 }
 
 .c-card:hover {
@@ -2068,15 +2067,12 @@ table {
 }
 
 .g-3 {
-  gap: var(--space-md);
 }
 
 .g-4 {
-  gap: var(--space-lg);
 }
 
 .g-5 {
-  gap: var(--space-xl);
 }
 
 .gap-3 {
@@ -2213,6 +2209,18 @@ svg {
 
   .nav-link {
     padding: var(--space-md);
+  }
+
+  .g-3 {
+    gap: var(--space-md);
+  }
+
+  .g-4 {
+    gap: var(--space-lg);
+  }
+
+  .g-5 {
+    gap: var(--space-xl);
   }
 }
 
